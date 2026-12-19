@@ -1,0 +1,6 @@
+streamlit
+gspread
+qrcode
+urlencode
+BytesIO
+datetime
