@@ -1,5 +1,4 @@
 streamlit
 gspread
 qrcode
-BytesIO
 datetime
